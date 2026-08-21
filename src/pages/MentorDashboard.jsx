@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { supabase } from '../lib/supabase'
+import TopBar from '../components/TopBar'
 
 export default function MentorDashboard() {
   const [reports, setReports] = useState([])
@@ -18,7 +19,7 @@ export default function MentorDashboard() {
 
   return (
     <div className="p-8">
-      <h1 className="text-2xl font-bold mb-4">Mentor Dashboard</h1>
+      <TopBar title="Mentor Dashboard" />
       <div className="grid gap-2">
         {reports.map(r => (
           <div key={r.id} className="bg-white p-3 rounded shadow">
